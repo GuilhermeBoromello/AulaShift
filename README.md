@@ -1,12 +1,20 @@
-# React + Vite
+# Algoritmo do Projeto
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+1 - Criar a pasta
+2 - Abrir a pasta no vsCode
+3 - Criar o projeto React
+4 - Instalar as dependências node_modules
+5 - Limpar o projeto
+6 - Iniciar o git com o comando "git init"
+7 - Executar o projeto
+8 - Criar as pastas "components" e "routes"
+9 - Criar os componentes dentro das respectivas pastas
+10 - Criar a estrutura do código de cada componente com "rafce"
+11 - Instalar as dependências para o uso do projeto
 
-Currently, two official plugins are available:
+    npm install json-server
+    npm install react-hook-form
+    npm install react-icons
+    npm install react-router-dom
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+12 - 
