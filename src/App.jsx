@@ -5,12 +5,14 @@ import Cliente from './routes/Cliente'
 import ListaProdutos from './routes/ListaProdutos'
 import Produto from './routes/Produto'
 import Nav from './components/Nav'
+import Footer from './components/Footer'
 
 function App() {
     return (
         // Habilita a navegação por rotas
         <BrowserRouter>
             <Nav />
+            
             <main>
                 {/* Routes - Gerencia a exibição dos componentes com base na URL */}
                 <Routes>
@@ -28,6 +30,8 @@ function App() {
                     <Route path='/listaProdutos' element={<ListaProdutos />} />
                 </Routes>
             </main>
+
+            <Footer />
         </BrowserRouter>
     )
 }
