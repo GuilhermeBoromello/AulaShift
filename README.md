@@ -17,4 +17,4 @@
     npm install react-icons
     npm install react-router-dom
 
-12 - 
+12 - Preparar as rotas no componente App.jsx
