@@ -2,18 +2,22 @@ import Imagem from '../assets/carro4.jpg'
 
 const Home = () => {
     return (
-        <section>
-            <div>
-                <p>Carros Animados</p>
-                <h4>
+        <section className='bg-gray-900 text-white min-h-screen flex flex-col md:flex-row items-center justify-center p-8'>
+            <div className='flex-1 flex-col items-center md:items-start text-center md:text-left mb-8'>
+                <p className='text-lg text-gray-400'>
+                    Carros Animados
+                </p>
+                <h4 className='text-4xl sm:text-5xl md:text-6xl font-bold mt-2'>
                     Um dev guerreiro<br />de qualidade
                 </h4>
-                <button>Participar</button>
+                <button className='mt-8 p-4 bg-blue-600 text-white font-bold rounded-full shadow-lg hover:bg-blue-800 transition-colors duration-300'>
+                    Participar
+                </button>
             </div>
 
-            <div>
-                <img src={Imagem} alt="" />
-                <div></div>
+            <div className='flex-1 flex items-center justify-center relative'>
+                <img src={Imagem} alt="" className='w-full max-w-sm md:max-w-md lg:max-w-lg relative z-10 rounded-lg'/>
+                <div className='absolute inset-0 bg-white opacity-30 rounded-full z-0 blur-3xl'></div>
             </div>
         </section>
     )
