@@ -18,3 +18,4 @@
     npm install react-router-dom
 
 12 - Preparar as rotas no componente App.jsx
+13 - Instalado a dependencia do tailwindcss - seguir de acordo com a documentaçao
